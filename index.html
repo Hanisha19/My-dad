@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>प्यारे पापा के लिए कविता</title>
+    <style>
+        /* Base Styling */
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #e0f2fe, #fef08a);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating Animated Background Characters */
+        .bg-character {
+            position: absolute;
+            font-size: 3.5rem;
+            animation: float Around 8s ease-in-out infinite alternate;
+            opacity: 0.8;
+            user-select: none;
+        }
+
+        .char1 { top: 10%; left: 8%; animation-delay: 0s; }
+        .char2 { top: 75%; left: 12%; animation-delay: 2s; }
+        .char3 { top: 15%; right: 10%; animation-delay: 1.5s; }
+        .char4 { top: 70%; right: 8%; animation-delay: 3.5s; }
+
+        @keyframes float {
+            0% { transform: translateY(0) scale(1) rotate(0deg); }
+            100% { transform: translateY(-20px) scale(1.1) rotate(10deg); }
+        }
+
+        /* Poem Container */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 24px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            border: 4px solid #facc15;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #0284c7;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .poem {
+            font-size: 1.3rem;
+            line-height: 2;
+            color: #334155;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .highlight {
+            color: #db2777;
+            font-weight: bold;
+        }
+
+        /* Interactive Hearts */
+        .heart-btn {
+            background: #f43f5e;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .heart-btn:hover {
+            transform: scale(1.05);
+            background: #e11d48;
+        }
+
+        .heart-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-character char1">🐻‍❄️👑</div> 
+    <div class="bg-character char2">🐧❤️</div> 
+    <div class="bg-character char3">🐨✨</div> 
+    <div class="bg-character char4">☀️🎈</div> 
+
+    <div class="card">
+        <h1>✨ मेरे प्यारे पापा ✨</h1>
+        
+        <div class="poem">
+            उंगली पकड़कर चलना सिखाया,<br>
+            हर मुश्किल में हंसना सिखाया।<br>
+            <span class="highlight">मेरे पापा हैं सबसे प्यारे,</span><br>
+            जैसे चमकीले चंदा-तारे।<br><br>
+            
+            जब भी मैं डगमगाता हूँ,<br>
+            पापा का मजबूत हाथ पाता हूँ।<br>
+            मेरी खुशी में वो खुश होते हैं,<br>
+            सुपरमैन से भी बढ़कर वो होते हैं।<br><br>
+            
+            थैंक यू पापा मुझे इतना प्यार देने के लिए,<br>
+            दुनिया के <span class="highlight">बेस्ट पापा</span> बनने के लिए! 
+        </div>
+
+        <button class="heart-btn" onclick="celebrate()">पापा को प्यार भेजें! ❤️</button>
+    </div>
+
+    <script>
+        function celebrate() {
+            alert("❤️ पापा के लिए ढेर सारा प्यार भेज दिया गया है! आप दुनिया के सबसे अच्छे बेटे/बेटी हैं! ❤️");
+        }
+    </script>
+</body>
+</html>
